@@ -1,0 +1,7 @@
+# Progreso
+
+* Se denominará como nivel a cada proceso de aprendizaje del alumno
+* El alumno serán capaz de visualizar niveles disponibles para él
+* El alumno podrá visualizar que hay niveles bloqueados
+* En cada nivel se podrá diferenciar cual es la principal actividad: lección, cuestionario, video o ejercicio.
+* El alumno podrá diferenciar entre niveles vistos y no-vistos
