@@ -1,4 +1,13 @@
-# Introducción a la OMRI (video 207)
+# Sección 1
+
+1. Video - Introducción a la OMRI (video 207)
+2. Lección - Reglamento OMRI
+3. Cuestionario
+
+# Sección 2
+
+1. Lección - Plataformas a utilizar
+2. 
 
 # Omegaup
 
