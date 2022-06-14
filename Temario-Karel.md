@@ -1,4 +1,13 @@
+# Sobre el temario
+
+* El alumno obtendrá "1 puntito de energía" por cada video visto o por cada lección leida.
+* El alumno obtendrá "2 puntitos de energia" por cada cuestionario terminado con mínimo 9 de calificación.
+* El alumno obtendrá "3 puntitos de energia" por cada problema con más de 80 puntos en Omegaup
+* Cada sección tendrá un mínimo número de "puntitos de energia" necesarios para ser desbloqueada
+
 # Sección 1 - La OMRI
+
+Puntos necesarios: 0
 
 1. Video 
    - Introducción a la OMRI (video 207)
@@ -10,6 +19,8 @@
    - Preguntas sobre el OMRI
 
 # Sección 2 - La programación y Karel
+
+Puntos necesarios: 4
 
 1. Video 
    - ¿Qué es programar? (video faltante, que incluya niños)
@@ -26,6 +37,8 @@
    - Identificar a Karel y su mundo
 
 # Sección 3 - Todo sobre Karelbug
+
+Puntos necesarios: 9 
 
 1. Video
    - ¿Qué es KarelBug? (video 211)
