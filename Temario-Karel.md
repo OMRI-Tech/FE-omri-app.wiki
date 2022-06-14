@@ -9,18 +9,20 @@
 
 Puntos necesarios: 0
 
-1. Video 
+1. Video +1
    - Introducción a la OMRI (video 207)
-2. Lección
+2. Lección +1
    - Reglamento OMRI
    - Nota: Se debe incluir cláusulas para buen uso de foro
-3. Cuestionario
+3. Video +1
+   - Sobre el app (FALTA)
+4. Cuestionario +2
    - Preguntas sobre el reglamento
    - Preguntas sobre el OMRI
 
 # Sección 2 - La programación y Karel
 
-Puntos necesarios: 4
+Puntos necesarios: 5
 
 1. Video 
    - ¿Qué es programar? (video faltante, que incluya niños)
@@ -38,7 +40,7 @@ Puntos necesarios: 4
 
 # Sección 3 - Todo sobre Karelbug
 
-Puntos necesarios: 9 
+Puntos necesarios: 10 (total 11)
 
 1. Video
    - ¿Qué es KarelBug? (video 211)
@@ -58,6 +60,8 @@ Puntos necesarios: 9
 
 # Sección 4 - Comandos básicos de Karel
 
+Puntos necesarios: 19 (total 20)
+
 1. Lección
    - Programando Karel https://omegaup.com/karel.js/manual/karel3JAVA.html
 2. Lección
@@ -69,6 +73,8 @@ Puntos necesarios: 9
    - ejercicios de súperavanza
 
 # Sección 5 - Jueces en línea
+
+Puntos necesarios: 24 (total 25)
 
 1. Lección
    - Plataformas a utilizar (omegaup y jueces, correo electrónico y computadora)
@@ -85,6 +91,8 @@ Puntos necesarios: 9
    - Cómo hacer una cuenta en Karelotitlan y hacer envios (video 240)
 
 # Sección 6 - Sentencia de control parte 1 (if)
+
+Puntos necesarios: 30 (total 34)
 
 1. Lección 
    - Sentencias de Control de Karel https://omegaup.com/karel.js/manual/karel5JAVA.html
@@ -106,6 +114,8 @@ Puntos necesarios: 9
    - Problema 2 para confirmar uso de sentencia if
 
 # Sección 7 - Sentencias de control parte 2 (iteratel, if else, while)
+
+Puntos necesarios: 47 (total 50)
 
 1. Lección
    - La sentencia iterate https://omegaup.com/karel.js/manual/karel8JAVA.html
@@ -130,6 +140,8 @@ Puntos necesarios: 9
 
 # Sección 8 - Funciones
 
+Puntos necesarios: 63 (total 66 puntos)
+
 1. Lección
    - La sentencia void https://omegaup.com/karel.js/manual/karel11JAVA.html
 2. Video
@@ -153,6 +165,8 @@ Puntos necesarios: 9
 
 # Sección 9 - La receta
 
+Puntos necesarios: 80 (total 85)
+
 1. Video
    - Método de resolución de problemas (video 256)
 2. Lección
@@ -172,6 +186,8 @@ Puntos necesarios: 9
 10. Problema
 
 # Sección 10 - Recursión
+
+Puntos necesarios: 105 (total 105)
 
 1. Lección
    - Recursividad https://omegaup.com/karel.js/manual/karel15JAVA.html
@@ -199,6 +215,8 @@ Puntos necesarios: 9
 12. Problema
 
 # Sección 11 - Recursion con parámetros
+
+Puntos necesarios: 128 (total 128)
 
 1. Lección
    - Parámetros en funciones https://omegaup.com/karel.js/manual/karel12JAVA.html
