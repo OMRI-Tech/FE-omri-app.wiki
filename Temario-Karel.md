@@ -214,6 +214,15 @@ Puntos necesarios: 105 (total 105)
 11. Problema
 12. Problema
 
+# Sección 11 - Memorizando con recursion
+
+1. Lección 
+   - Memorizar una línea de numeros
+2. Lección 
+   - Memorizar un mapa
+3. Problemas
+   - Terminar con el 50% de problemas de recursion de karelotitlan
+
 # Sección 11 - Recursion con parámetros
 
 Puntos necesarios: 128 (total 128)
